@@ -1,0 +1,9 @@
+[package]
+name = "iris-inference"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ort = { version = "2.0.0-rc.12", features = ["download-binaries"] }
+ndarray = "0.17"
+clap = { version = "4", features = ["derive"] }
